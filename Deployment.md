@@ -1,4 +1,3 @@
-# Deployment <br/>
 In terms of deployment, we use Amazon Web Services (AWS) and Amazon Elastic Compute Cloud (EC2) as our cloud server host.  We use EC2 to host the server which will run our frontend, backend and database. <br/>
 
 ### Part 1: Deploy MEAN app
